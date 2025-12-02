@@ -1,0 +1,13 @@
+#container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grid-item{
+    padding: 30.4px;
+    border: 2px solid #ddd;
+    
+}
+.blues{
+    background-color: aqua;
+}
