@@ -1,11 +1,28 @@
 #container{
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: wrap;   
+    justify-content: center;
+    width: 80vw;
+    height: 80vh; 
+}
+#button{
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+
+}
+
+
+#reset{
+    background-color: red;
+    display: flex;
+    align-content: center;
+
 }
 
 .grid-item{
-    padding: 30.4px;
-    border: 2px solid #ddd;
+    border: 1px solid #ddd;
+    flex: 0 0 1;
     
 }
 .blues{
